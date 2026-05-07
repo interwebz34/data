@@ -9,3 +9,8 @@ apps.dtic.mil
 ndia.dtic.mil
 stackoverflow.com
 nationstates.net
+forum.nationstates.net
+tapatalk.com
+yuku.com
+warships1discussionboards.yuku.com
+nps.edu
