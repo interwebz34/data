@@ -1,5 +1,11 @@
 stackexchange.com
+law.stackexchange.com
+aviation.stackexchange.com
+politics.stackexchange.com
+en.wikipedia.org
 superuser.com
 dtic.mil
+apps.dtic.mil
+ndia.dtic.mil
 stackoverflow.com
 nationstates.net
